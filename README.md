@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/praveentech9843/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0131-palindrome-partitioning](https://github.com/praveentech9843/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/praveentech9843/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/praveentech9843/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/praveentech9843/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/praveentech9843/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/praveentech9843/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/praveentech9843/Leetcode/tree/master/0067-add-binary) |
+| [0131-palindrome-partitioning](https://github.com/praveentech9843/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/praveentech9843/Leetcode/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/praveentech9843/Leetcode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/praveentech9843/Leetcode/tree/master/0412-fizz-buzz) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/praveentech9843/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/praveentech9843/Leetcode/tree/master/0078-subsets) |
+| [0131-palindrome-partitioning](https://github.com/praveentech9843/Leetcode/tree/master/0131-palindrome-partitioning) |
 ## Number Theory
 |  |
 | ------- |

@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/praveentech9843/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/praveentech9843/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/praveentech9843/Leetcode/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/praveentech9843/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/praveentech9843/Leetcode/tree/master/0200-number-of-islands) |
 | [0303-range-sum-query-immutable](https://github.com/praveentech9843/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0393-utf-8-validation](https://github.com/praveentech9843/Leetcode/tree/master/0393-utf-8-validation) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/praveentech9843/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/praveentech9843/Leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/praveentech9843/Leetcode/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/praveentech9843/Leetcode/tree/master/0198-house-robber) |
 | [0746-min-cost-climbing-stairs](https://github.com/praveentech9843/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/praveentech9843/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [0931-minimum-falling-path-sum](https://github.com/praveentech9843/Leetcode/tree/master/0931-minimum-falling-path-sum) |

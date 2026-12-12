@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/praveentech9843/Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/praveentech9843/Leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/praveentech9843/Leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/praveentech9843/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/praveentech9843/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/praveentech9843/Leetcode/tree/master/0704-binary-search) |
@@ -432,4 +433,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/praveentech9843/Leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/praveentech9843/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

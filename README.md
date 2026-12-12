@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/praveentech9843/Leetcode/tree/master/0007-reverse-integer) |
+| [0062-unique-paths](https://github.com/praveentech9843/Leetcode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/praveentech9843/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/praveentech9843/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/praveentech9843/Leetcode/tree/master/0069-sqrtx) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/praveentech9843/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0062-unique-paths](https://github.com/praveentech9843/Leetcode/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/praveentech9843/Leetcode/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/praveentech9843/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/praveentech9843/Leetcode/tree/master/0131-palindrome-partitioning) |
@@ -405,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/praveentech9843/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/praveentech9843/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

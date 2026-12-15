@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/praveentech9843/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/praveentech9843/Leetcode/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/praveentech9843/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0127-word-ladder](https://github.com/praveentech9843/Leetcode/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/praveentech9843/Leetcode/tree/master/0133-clone-graph) |
 | [0139-word-break](https://github.com/praveentech9843/Leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/praveentech9843/Leetcode/tree/master/0141-linked-list-cycle) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/praveentech9843/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/praveentech9843/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/praveentech9843/Leetcode/tree/master/0072-edit-distance) |
+| [0127-word-ladder](https://github.com/praveentech9843/Leetcode/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/praveentech9843/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/praveentech9843/Leetcode/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/praveentech9843/Leetcode/tree/master/0383-ransom-note) |
@@ -397,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/praveentech9843/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/praveentech9843/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0112-path-sum](https://github.com/praveentech9843/Leetcode/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/praveentech9843/Leetcode/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/praveentech9843/Leetcode/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/praveentech9843/Leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/praveentech9843/Leetcode/tree/master/0200-number-of-islands) |
@@ -494,4 +497,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/praveentech9843/Leetcode/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/praveentech9843/Leetcode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->

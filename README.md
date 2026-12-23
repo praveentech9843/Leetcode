@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/praveentech9843/Leetcode/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/praveentech9843/Leetcode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/praveentech9843/Leetcode/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/praveentech9843/Leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/praveentech9843/Leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/praveentech9843/Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/praveentech9843/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/praveentech9843/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [0055-jump-game](https://github.com/praveentech9843/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/praveentech9843/Leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/praveentech9843/Leetcode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/praveentech9843/Leetcode/tree/master/0118-pascals-triangle) |
@@ -531,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/praveentech9843/Leetcode/tree/master/0055-jump-game) |
 | [0860-lemonade-change](https://github.com/praveentech9843/Leetcode/tree/master/0860-lemonade-change) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/praveentech9843/Leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Quickselect
